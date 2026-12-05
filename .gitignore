@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE and OS
+.DS_Store
+.vscode/
+
+# Model and dataset files
+*.pt
+*.pth
+*.pkl
+*.joblib
+dataset/
+# Virtual environments
+backend/venv/
+backend/.venv/
+# Private resume documents
+backend/*.docx
+
+# Resume testing files
+backend/empty_resume.pdf
+backend/large_resume.pdf
+backend/invalid.txt

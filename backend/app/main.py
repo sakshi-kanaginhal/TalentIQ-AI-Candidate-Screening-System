@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routes import auth, jobs, resumes, matching,candidates,applications,analytics
+from app.routes import auth, jobs, resumes, matching,candidates,applications,analytics, chatbot
 from fastapi.middleware.cors import CORSMiddleware
 app = FastAPI(
     title="AI-Assisted Candidate Screening System",
@@ -24,6 +24,7 @@ app.include_router(matching.router)
 app.include_router(candidates.router)
 app.include_router(applications.router)
 app.include_router(analytics.router)
+app.include_router(chatbot.router)
 
 @app.get("/")
 def home():

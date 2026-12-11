@@ -36,3 +36,4 @@ backend/*.docx
 backend/empty_resume.pdf
 backend/large_resume.pdf
 backend/invalid.txt
+backend/.env

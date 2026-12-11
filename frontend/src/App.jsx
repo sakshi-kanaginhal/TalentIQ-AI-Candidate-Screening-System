@@ -18,6 +18,7 @@ import Jobs from './Jobs'
 import Candidates from './Candidates'
 import Applications from './Applications'
 import Analytics from './Analytics'
+import Chatbot from './Chatbot'
 import './App.css'
 
 const recruiterMenu = [
@@ -26,6 +27,7 @@ const recruiterMenu = [
   { name: 'Candidates', icon: 'users' },
   { name: 'Applications', icon: 'file' },
   { name: 'Analytics', icon: 'chart' },
+  { name: 'AI Assistant', icon: 'ai' },
 ]
 
 const candidateMenu = [
@@ -34,6 +36,7 @@ const candidateMenu = [
   { name: 'My Applications', icon: 'file' },
   { name: 'My Resume', icon: 'upload' },
   { name: 'Profile', icon: 'user' },
+  { name: 'AI Assistant', icon: 'ai' },
 ]
 
 const icons = {
@@ -46,6 +49,7 @@ const icons = {
   user: '♙',
   logout: '↪',
   search: '⌕',
+  ai: '✧',
 }
 
 function Icon({ name }) {
@@ -685,6 +689,8 @@ function App() {
         {!isCandidate && activePage === 'Analytics' && (
           <Analytics analytics={analytics} />
         )}
+        {activePage === 'AI Assistant' && <Chatbot />}
+        
 
         {isCandidate && activePage === 'Browse Jobs' && (
           <div className="page-content">

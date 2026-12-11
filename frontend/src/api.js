@@ -185,3 +185,13 @@ export async function applyToJob(jobId) {
 export async function getMyApplications() {
   return apiRequest('/applications/my')
 }
+// AI Chatbot
+export async function sendChatMessage(message, history = []) {
+  return apiRequest('/chatbot/chat', {
+    method: 'POST',
+    body: JSON.stringify({
+      message,
+      history,
+    }),
+  })
+}
